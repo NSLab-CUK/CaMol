@@ -99,7 +99,7 @@ The following options can be passed to the below commands for fine-tuning the mo
 
 Please cite our [paper](https://ieeexplore.ieee.org/document/11780593) if you find *CaMol* useful in your work:
 ```
-@Article{hoang2025mitigating_TNSE,
+@Article{hoang2026_TCBB,
       author  = {Van Thuy Hoang and Huu-Tuong Ho and O-Joun Lee},
       journal = {IEEE Transactions on Computational Biology and Bioinformatics},
       title   = {Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction},
