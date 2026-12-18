@@ -85,14 +85,32 @@ The following options can be passed to the below commands for fine-tuning the mo
 
 ## 3. Reference
 
+:page_with_curl: Paper [on IEEE TCBB](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10723156): 
+* [![DOI](http://img.shields.io/:DOI-10.1109/TCBBIO.2026.3751415-FAB70C?style=flat-square&logo=doi)](https://doi.org/10.1109/TCBBIO.2026.3751415)
+
 :page_with_curl: Paper [on arXiv](https://arxiv.org/): 
 * [![arXiv](https://img.shields.io/badge/arXiv-2601.11135-b31b1b?style=flat-square&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2601.11135) 
+
+:pencil: Blog post [on Network Science Lab](https://nslab-cuk.github.io/): 
+* [![Web](https://img.shields.io/badge/NS@CUK-Post-0C2E86?style=flat-square&logo=jekyll&logoColor=FFFFFF)](https://nslab-cuk.github.io/2026/02/23/CaMol/)
 
 
 ## 4. Citing CaMol
 
-Please cite our [paper](https://arxiv.org/abs/2601.11135) if you find *CaMol* useful in your work:
+Please cite our [paper](https://ieeexplore.ieee.org/document/11780593) if you find *CaMol* useful in your work:
 ```
+@Article{hoang2025mitigating_TNSE,
+      author  = {Van Thuy Hoang and Huu-Tuong Ho and O-Joun Lee},
+      journal = {IEEE Transactions on Computational Biology and Bioinformatics},
+      title   = {Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction},
+      year    = {2026},
+      issn    = {2998-4165},
+      volume  = {23},
+      number  = {6},
+      pages   = {2878--2892},
+      doi     = {10.1109/TCBBIO.2026.3751415},
+}
+
 @misc{hoang2026contextawaregraphcausalityinference,
       title={Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction}, 
       author={Van Thuy Hoang and O-Joun Lee},
